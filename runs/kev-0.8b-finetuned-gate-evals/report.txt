@@ -1,0 +1,33 @@
+Kev Gatekeeper Evaluation on PubMedQA (pqaa_dev_set.json)
+Endpoint: http://localhost:8009 (threshold=0.50)
+Evaluated: 10 PMIDs (skipped=0)
+
+=== Baseline llama3.1:8b Performance ===
+Evaluated n=10
+Accuracy 0.900000
+Macro-F1 0.473684
+
+              precision    recall  f1-score   support
+
+         yes     1.0000    0.9000    0.9474        10
+          no     0.0000    0.0000    0.0000         0
+       maybe     0.0000    0.0000    0.0000         0
+
+    accuracy                         0.9000        10
+   macro avg     0.3333    0.3000    0.3158        10
+weighted avg     1.0000    0.9000    0.9474        10
+
+Confusion Matrix (rows=truth, cols=pred):
+             yes      no   maybe
+yes            9       1       0
+no             0       0       0
+maybe          0       0       0
+
+=== Hallucination Rate: llama3.1 Correct vs. Wrong ===
+Overall:            1/10    ( 10.00%)  mean_p=0.1272
+llama3.1 Right:     1/9     ( 11.11%)  mean_p=0.1298
+llama3.1 Wrong:     0/1     (  0.00%)  mean_p=0.1039
+
+=== Gating Impact on llama3.1 Accuracy ===
+Accepted (n=9): acc=0.8889, macro_f1=0.4706
+Flagged  (n=1): acc=1.0000, macro_f1=1.0000

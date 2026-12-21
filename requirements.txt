@@ -1,0 +1,12 @@
+# For GPU support with PyTorch, install torch with the CUDA index URL first:
+#   pip install torch==2.14.1 --index-url https://download.pytorch.org/whl/cu126
+torch==2.14.1
+sentence-transformers==6.1.0
+scikit-learn==1.9.1
+datasets==5.2.0
+tqdm==4.70.1
+psycopg[binary]==3.3.10
+pgvector==0.5.1
+python-dotenv==1.2.4
+lxml==6.1.3
+ollama==0.6.5

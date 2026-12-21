@@ -1,0 +1,18 @@
+{
+  "dataset": "C:\\Users\\gary\\Desktop\\Programming + AI\\Python\\hi744\\pubmedqa\\data\\pqaa_dev_set.json",
+  "model": "neuml/bioclinical-modernbert-base-embeddings",
+  "device": "cuda",
+  "rows_before_upsert": 90441,
+  "rows_after_upsert": 90441,
+  "contexts_upserted": 29,
+  "avg_contexts": 2.9,
+  "min_contexts": 2,
+  "max_contexts": 3,
+  "elapsed_seconds": 4.65,
+  "n_questions": 10,
+  "top_k": 3,
+  "precision_at_k": 0.7,
+  "recall_at_k": 0.7333333333333333,
+  "hit_rate_at_k": 1.0,
+  "full_recall_rate_at_k": 0.3
+}

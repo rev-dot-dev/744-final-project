@@ -1,0 +1,78 @@
+{
+  "overall": {
+    "n": 10,
+    "flagged": 1,
+    "hallucination_rate": 0.1,
+    "mean_p_hallucination": 0.12717
+  },
+  "llama_correct": {
+    "n": 9,
+    "flagged": 1,
+    "hallucination_rate": 0.1111111111111111,
+    "mean_p_hallucination": 0.12975555555555554
+  },
+  "llama_wrong": {
+    "n": 1,
+    "flagged": 0,
+    "hallucination_rate": 0.0,
+    "mean_p_hallucination": 0.1039
+  },
+  "gating_impact": {
+    "accepted": {
+      "n": 9,
+      "labels": [
+        "yes",
+        "no",
+        "maybe"
+      ],
+      "accuracy": 0.8888888888888888,
+      "macro_f1": 0.47058823529411764,
+      "confusion_matrix": [
+        [
+          8,
+          1,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ]
+      ],
+      "report": "              precision    recall  f1-score   support\n\n         yes     1.0000    0.8889    0.9412         9\n          no     0.0000    0.0000    0.0000         0\n       maybe     0.0000    0.0000    0.0000         0\n\n    accuracy                         0.8889         9\n   macro avg     0.3333    0.2963    0.3137         9\nweighted avg     1.0000    0.8889    0.9412         9\n"
+    },
+    "flagged": {
+      "n": 1,
+      "labels": [
+        "yes",
+        "no",
+        "maybe"
+      ],
+      "accuracy": 1.0,
+      "macro_f1": 1.0,
+      "confusion_matrix": [
+        [
+          1,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ]
+      ],
+      "report": "              precision    recall  f1-score   support\n\n         yes     1.0000    1.0000    1.0000         1\n          no     0.0000    0.0000    0.0000         0\n       maybe     0.0000    0.0000    0.0000         0\n\n    accuracy                         1.0000         1\n   macro avg     0.3333    0.3333    0.3333         1\nweighted avg     1.0000    1.0000    1.0000         1\n"
+    }
+  }
+}

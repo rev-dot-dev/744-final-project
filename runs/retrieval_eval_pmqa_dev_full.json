@@ -1,0 +1,18 @@
+{
+  "dataset": "pubmedqa\\data\\pqaa_dev_set.json",
+  "model": "neuml/bioclinical-modernbert-base-embeddings",
+  "device": "cuda",
+  "rows_before_upsert": 55548,
+  "rows_after_upsert": 90441,
+  "contexts_upserted": 34893,
+  "avg_contexts": 3.09637057414145,
+  "min_contexts": 1,
+  "max_contexts": 8,
+  "elapsed_seconds": 1301.88,
+  "n_questions": 11269,
+  "top_k": 4,
+  "precision_at_k": 0.4950749844706718,
+  "recall_at_k": 0.6686563222325046,
+  "hit_rate_at_k": 0.9722246871949596,
+  "full_recall_rate_at_k": 0.3298429319371728
+}

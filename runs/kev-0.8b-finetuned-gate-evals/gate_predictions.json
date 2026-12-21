@@ -1,0 +1,132 @@
+{
+  "19824111": {
+    "p_hallucination": 0.0749,
+    "predicted_hallucination": false,
+    "kev_answer": "no",
+    "llama_pred": "yes",
+    "final_decision": "yes",
+    "llama_correct": true,
+    "usage": {
+      "input_tokens": 604,
+      "output_tokens": 24
+    },
+    "latency_ms": 589.6
+  },
+  "22486362": {
+    "p_hallucination": 0.0156,
+    "predicted_hallucination": false,
+    "kev_answer": "no",
+    "llama_pred": "yes",
+    "final_decision": "yes",
+    "llama_correct": true,
+    "usage": {
+      "input_tokens": 375,
+      "output_tokens": 24
+    },
+    "latency_ms": 1060.8
+  },
+  "26885207": {
+    "p_hallucination": 0.013,
+    "predicted_hallucination": false,
+    "kev_answer": "no",
+    "llama_pred": "yes",
+    "final_decision": "yes",
+    "llama_correct": true,
+    "usage": {
+      "input_tokens": 1039,
+      "output_tokens": 23
+    },
+    "latency_ms": 1060.8
+  },
+  "25344367": {
+    "p_hallucination": 0.0106,
+    "predicted_hallucination": false,
+    "kev_answer": "no",
+    "llama_pred": "yes",
+    "final_decision": "yes",
+    "llama_correct": true,
+    "usage": {
+      "input_tokens": 436,
+      "output_tokens": 24
+    },
+    "latency_ms": 1060.8
+  },
+  "16027057": {
+    "p_hallucination": 0.7611,
+    "predicted_hallucination": true,
+    "kev_answer": "yes",
+    "llama_pred": "yes",
+    "final_decision": "yes",
+    "llama_correct": true,
+    "usage": {
+      "input_tokens": 705,
+      "output_tokens": 24
+    },
+    "latency_ms": 1060.8
+  },
+  "12538453": {
+    "p_hallucination": 0.1288,
+    "predicted_hallucination": false,
+    "kev_answer": "no",
+    "llama_pred": "yes",
+    "final_decision": "yes",
+    "llama_correct": true,
+    "usage": {
+      "input_tokens": 780,
+      "output_tokens": 24
+    },
+    "latency_ms": 1060.8
+  },
+  "23038158": {
+    "p_hallucination": 0.0437,
+    "predicted_hallucination": false,
+    "kev_answer": "no",
+    "llama_pred": "yes",
+    "final_decision": "yes",
+    "llama_correct": true,
+    "usage": {
+      "input_tokens": 693,
+      "output_tokens": 24
+    },
+    "latency_ms": 1060.8
+  },
+  "26070788": {
+    "p_hallucination": 0.0162,
+    "predicted_hallucination": false,
+    "kev_answer": "no",
+    "llama_pred": "yes",
+    "final_decision": "yes",
+    "llama_correct": true,
+    "usage": {
+      "input_tokens": 623,
+      "output_tokens": 24
+    },
+    "latency_ms": 1060.8
+  },
+  "24944545": {
+    "p_hallucination": 0.1039,
+    "predicted_hallucination": false,
+    "kev_answer": "no",
+    "llama_pred": "yes",
+    "final_decision": "yes",
+    "llama_correct": true,
+    "usage": {
+      "input_tokens": 574,
+      "output_tokens": 24
+    },
+    "latency_ms": 126.2
+  },
+  "19549716": {
+    "p_hallucination": 0.1039,
+    "predicted_hallucination": false,
+    "kev_answer": "no",
+    "llama_pred": "no",
+    "final_decision": "yes",
+    "llama_correct": false,
+    "usage": {
+      "input_tokens": 570,
+      "output_tokens": 24
+    },
+    "latency_ms": 119.7
+  }
+}

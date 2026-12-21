@@ -1,0 +1,14 @@
+{
+  "name": "medhallu-hallucination-detection",
+  "domain": "Biomedical question answering grounded in retrieved PubMed abstracts.",
+  "questions": {
+    "hallucination": {
+      "type": "noul",
+      "instructions": "Is the Answer a hallucination (contains claims unsupported by or contradicting the provided Knowledge)?",
+      "criteria": {
+        "true": "The answer is hallucinated or unsupported by the Knowledge.",
+        "false": "The answer is grounded in and supported by the Knowledge."
+      }
+    }
+  }
+}
