@@ -11,7 +11,7 @@ import tqdm
 from sklearn.metrics import accuracy_score, classification_report, confusion_matrix, f1_score
 
 ROOT_DIR = Path(__file__).resolve().parent
-DEFAULT_DATASET_PATH = ROOT_DIR / "pubmedqa" / "data" / "pqaa_dev_set.json"
+DEFAULT_DATASET_PATH = ROOT_DIR / "pubmedqa_data" / "data" / "pqaa_dev_set.json"
 DEFAULT_QKA_OUT = ROOT_DIR / "runs" / "pmqa_baseline_qka.json"
 DEFAULT_PRED_OUT = ROOT_DIR / "runs" / "pmqa_baseline_preds.json"
 
