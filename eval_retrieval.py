@@ -176,7 +176,6 @@ def main():
     print(f"Precision@{top_k:<2}        : {summary['precision_at_k']:.4f}")
     print(f"Recall@{top_k:<2}           : {summary['recall_at_k']:.4f}")
     print(f"Hit Rate@{top_k:<2}         : {summary['hit_rate_at_k']:.4f}")
-    print(f"Full Recall@{top_k:<2}      : {summary['full_recall_rate_at_k']:.4f}")
     print(f"Elapsed             : {summary['elapsed_seconds']:.1f}s")
     print(f"Saved summary to    : {DEFAULT_OUT_PATH}")
 
